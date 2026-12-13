@@ -1,5 +1,5 @@
 -- CHỈ DÀNH CHO LAB TRÊN MÁY CÁ NHÂN. Chạy với quyền quản trị SQL Server.
--- Mật khẩu lab: LabUser@2026 - chỉ dùng trên máy cá nhân; nếu đổi thì gõ đúng mật khẩu mới trên form kết nối.
+-- Mật khẩu lab:  - chỉ dùng trên máy cá nhân; nếu đổi thì gõ đúng mật khẩu mới trên form kết nối.
 USE [master];
 GO
 IF NOT EXISTS (SELECT 1 FROM sys.sql_logins WHERE name = N'lab1_user')
